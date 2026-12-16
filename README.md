@@ -1,376 +1,230 @@
-# THE UNCOMMON ENGINEER
+# BALAKUMAR V.
 
-### BALAKUMAR V · COMPUTER SCIENCE ENGINEERING
+### SOFTWARE ENGINEER IN THE MAKING · CREATOR BY CURIOSITY
 
-\<p align="center">
-&#x20; \<samp>ENGINEERING IS NOT JUST ABOUT WRITING CODE.\</samp>\<br/>
-&#x20; \<samp>IT IS ABOUT QUESTIONING WHAT CAN BE BUILT.\</samp>
-\</p>
+\<p align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=260&color=0:10151D,50:202A34,100:10151D&text=MAKE%20IT%20MATTER.&fontSize=58&fontColor=F4F0E8&fontAlignY=43&desc=I%20BUILD%20AT%20THE%20INTERSECTION%20OF%20IDEAS%20AND%20ENGINEERING.&descSize=12&descColor=F0A45D&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&height=260\&color=0:10151D,50:202A34,100:10151D\&text=MAKE%20IT%20MATTER.\&fontSize=58\&fontColor=F4F0E8\&fontAlignY=43\&desc=I%20BUILD%20AT%20THE%20INTERSECTION%20OF%20IDEAS%20AND%20ENGINEERING.\&descSize=12\&descColor=F0A45D\&descAlignY=65)" alt="Make it matter"/> \</p>
 
-\<p align="center">
-&#x20; \<a href="#-orientation">ORIENTATION\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-the-mindset">MINDSET\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-the-workbench">WORKBENCH\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-the-experiments">EXPERIMENTS\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-live-telemetry">TELEMETRY\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-outside-the-machine">OFFLINE\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="#-establish-contact">CONTACT\</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/balakumarvadivel](https://github.com/balakumarvadivel)">GITHUB\</a>   \&nbsp;\&nbsp; ◇ \&nbsp;\&nbsp;   \<a href="[https://www.linkedin.com/in/balakumarv123](https://www.linkedin.com/in/balakumarv123)">LINKEDIN\</a>   \&nbsp;\&nbsp; ◇ \&nbsp;\&nbsp;   \<a href="mailto\:vbalakumar.cs24\@bitsathy.ac.in">EMAIL\</a>   \&nbsp;\&nbsp; ◇ \&nbsp;\&nbsp;   \<a href="[https://github.com/balakumarvadivel?tab=repositories](https://github.com/balakumarvadivel?tab=repositories)">ARCHIVE\</a> \</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>01 — A DIFFERENT WAY TO LOOK AT ENGINEERING\</b>
-\</p>
+\<p align="center">   \<sub>THE CREATIVE ENGINEERING INDEX / 2026\</sub> \</p>
 
-```text
-   ┌─────────────────────────────────────────────┐
-   │                                             │
-   │       IDEAS ARE RAW MATERIAL.               │
-   │                                             │
-   │       CURIOSITY IS THE ENGINE.              │
-   │                                             │
-   │       ENGINEERING IS THE PROCESS.           │
-   │                                             │
-   │       IMPACT IS THE OBJECTIVE.              │
-   │                                             │
-   └─────────────────────────────────────────────┘
-```
+\<table> \<tr> \<td width="65%" valign="top">
 
-\<a name="-orientation">\</a>
+## A mind that builds.
 
-## ◉ 01 / ORIENTATION
+I'm **Balakumar**, a Computer Science Engineering student exploring how software can transform ideas into useful experiences.
 
-**Not another collection of technologies. A record of things I'm learning to engineer.**
+I work across frontend, backend, AI and data. I enjoy the entire process — questioning an idea, understanding its complexity, designing a solution and making it work.
 
-I'm **Balakumar V**, a Computer Science Engineering student interested in the intersection of full-stack engineering, artificial intelligence, and data-driven problem solving.
+I am not interested in learning technology just to collect tools.
 
-I enjoy moving between different layers of technology — from designing an interface and building an API to understanding data and experimenting with intelligent systems.
+**I want to understand what I can create with them.**
 
-I don't want to limit myself to one category of development.
+\</td> \<td width="35%" valign="top">
 
-I want to understand how systems work, why they fail, and how they can be made better.
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,react,nodejs,js,mongodb,mysql&perline=2&theme=dark](https://skillicons.dev/icons?i=python,react,nodejs,js,mongodb,mysql\&perline=2\&theme=dark)" alt="Selected technologies"/> \</p>
 
-**Current identity**
+\<p align="center">   \<sub>INDIA\</sub>\<br/>   \<sub>COMPUTER SCIENCE\</sub>\<br/>   \<sub>ALWAYS IN PROGRESS\</sub> \</p>
 
-| Dimension       | Direction                           |
-| :-------------- | :---------------------------------- |
-| Engineering     | Full-Stack Development              |
-| Exploration     | AI / Machine Learning               |
-| Intelligence    | Data Analytics                      |
-| Infrastructure  | Backend & API Engineering           |
-| Problem solving | Data Structures & Algorithms        |
-| Collaboration   | Product thinking & entrepreneurship |
+\</td> \</tr> \</table>
+
+## THE CREATIVE SYSTEM
+
+\<p align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=100&color=0:202A34,100:10151D&text=THINK%20%E2%86%92%20DESIGN%20%E2%86%92%20ENGINEER%20%E2%86%92%20EVOLVE&fontSize=21&fontColor=F0A45D](https://capsule-render.vercel.app/api?type=rect\&height=100\&color=0:202A34,100:10151D\&text=THINK%20%E2%86%92%20DESIGN%20%E2%86%92%20ENGINEER%20%E2%86%92%20EVOLVE\&fontSize=21\&fontColor=F0A45D)" alt="Creative engineering process"/> \</p>
+
+| DISCIPLINE          | WHAT I EXPLORE                         |
+| :------------------ | :------------------------------------- |
+| 01 / Interface      | React, JavaScript, HTML, CSS, Tailwind |
+| 02 / Systems        | Node.js, Express, REST APIs, FastAPI   |
+| 03 / Intelligence   | AI, ML, Generative AI                  |
+| 04 / Information    | Python, NumPy, Pandas, MySQL, MongoDB  |
+| 05 / Infrastructure | Git, GitHub, OCI, VS Code              |
 
 ---
 
-\<a name="-the-mindset">\</a>
+# THE PROJECT GALLERY
 
-## ◈ 02 / THE MINDSET
+\<sub>NOT JUST WHAT I BUILT. WHAT I LEARNED WHILE BUILDING IT.\</sub>
 
-### How I approach a problem
+\<table> \<tr> \<td width="50%" valign="top">
 
-I don't see development as a straight line from idea to code.
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=135&color=0:33271F,100:72533D&text=AGARAM&fontSize=42&fontColor=F8EBD7&fontAlign=10&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=135\&color=0:33271F,100:72533D\&text=AGARAM\&fontSize=42\&fontColor=F8EBD7\&fontAlign=10\&fontAlignY=55)" alt="AGARAM"/>
 
-I see it as a cycle of investigation.
+\<sub>01 — CULTURE / ARTIFICIAL INTELLIGENCE\</sub>
 
-```text
-          ┌──────────────────┐
-          │  QUESTION        │
-          │  Why does it     │
-          │  matter?         │
-          └────────┬─────────┘
-                   ↓
-          ┌──────────────────┐
-          │  INVESTIGATE     │
-          │  Understand the  │
-          │  actual problem  │
-          └────────┬─────────┘
-                   ↓
-          ┌──────────────────┐
-          │  ENGINEER        │
-          │  Design & build  │
-          └────────┬─────────┘
-                   ↓
-          ┌──────────────────┐
-          │  EXPERIMENT      │
-          │  Test different  │
-          │  approaches      │
-          └────────┬─────────┘
-                   ↓
-          ┌──────────────────┐
-          │  EVOLVE          │
-          │  Refine and      │
-          │  improve         │
-          └────────┬─────────┘
-                   │
-                   └──────↺
-```
+### Preserving stories through technology.
 
-My interests are constantly evolving, but the objective remains the same: build things that have a reason to exist.
+An AI-powered heritage preservation concept that explores manuscript digitization and converts historical knowledge into accessible digital storytelling.
 
----
+`OCR` `Tesseract` `Python` `React` `AI`
 
-\<a name="-the-workbench">\</a>
+**THE IDEA**
 
-## ⌘ 03 / THE WORKBENCH
+Make heritage easier to preserve, discover and experience.
 
-### Tools are instruments. Understanding is the skill.
+\</td>
+\<td width="50%" valign="top">
 
-**01 — Language systems**
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=135&color=0:172D39,100:345E6B&text=YANTRA&fontSize=42&fontColor=E3F4F3&fontAlign=10&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=135\&color=0:172D39,100:345E6B\&text=YANTRA\&fontSize=42\&fontColor=E3F4F3\&fontAlign=10\&fontAlignY=55)" alt="Yantra Generator"/>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" alt="C, C++, Python and JavaScript"/> \</p>
+\<sub>02 — COMPUTATION / TRADITION\</sub>
 
-**02 — Interface engineering**
+### Turning traditional calculations digital.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,tailwind,vite)" alt="HTML, CSS, React, Tailwind and Vite"/>
-\</p>
+Built computation logic for 13 traditional yantras using date, time, latitude and longitude.
 
-**03 — Backend architecture**
+`React` `JavaScript` `Tailwind CSS`
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,express](https://skillicons.dev/icons?i=fastapi,nodejs,express)" alt="FastAPI, Node.js and Express"/>
-\</p>
+**MY CONTRIBUTION**
 
-**04 — Data storage**
+Yantra computation engineering, structured JSON generation and dynamic result presentation.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb)" alt="PostgreSQL, MySQL, SQLite and MongoDB"/> \</p>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-**05 — Development environment**
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=135&color=0:273329,100:476447&text=ATTENDANCE&fontSize=33&fontColor\:E6F2DF&fontAlign=10&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=135\&color=0:273329,100:476447\&text=ATTENDANCE\&fontSize=33\&fontColor\:E6F2DF\&fontAlign=10\&fontAlignY=55)" alt="QR attendance"/>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker](https://skillicons.dev/icons?i=git,github,vscode,docker)" alt="Git, GitHub, VS Code and Docker"/> \</p>
+\<sub>03 — BACKEND / AUTOMATION\</sub>
 
-**06 — Data & intelligence**
+### Attendance without friction.
 
-`NumPy` · `Pandas` · `Matplotlib` · `Machine Learning` · `Generative AI`
+A QR-based attendance management system designed for quick, contactless attendance tracking.
 
----
+`Node.js` `Express` `MongoDB`
 
-\<a name="-the-experiments">\</a>
+**MY CONTRIBUTION**
 
-## ⟁ 04 / THE EXPERIMENTS
+Backend development, API design and database workflows.
 
-\<p align="center">   \<i>Every project begins with a question worth investigating.\</i> \</p>
+\</td>
+\<td width="50%" valign="top">
 
-These are selected engineering explorations, each approaching a different problem space.
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=135&color=0:30273C,100:65527B&text=FRONTEND%20FRENZY&fontSize=29&fontColor\:F0E8FC&fontAlign=10&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=135\&color=0:30273C,100:65527B\&text=FRONTEND%20FRENZY\&fontSize=29\&fontColor\:F0E8FC\&fontAlign=10\&fontAlignY=55)" alt="Frontend Frenzy"/>
 
-### EXPERIMENT 001 — AGARAM
+\<sub>04 — DESIGN / COLLABORATION\</sub>
 
-**AI FOR LIVING HERITAGE**
+### Interfaces under pressure.
 
-`CULTURE` × `LANGUAGE` × `ARTIFICIAL INTELLIGENCE`
+A competitive frontend hackathon project focused on responsive interfaces, usability and consistent layouts.
 
-**The question:** How can historical knowledge become more accessible to future generations?
+`React` `JavaScript` `Tailwind CSS`
 
-An AI-powered heritage preservation concept designed to transform historical manuscripts into accessible digital stories.
+**MY CONTRIBUTION**
 
-**The transformation pipeline**
+Frontend development in a collaborative, time-constrained environment.
 
-```text
-HISTORICAL MANUSCRIPT
-         │
-         ▼
-    OCR EXTRACTION
-         │
-         ▼
-     TRANSLATION
-         │
-         ▼
-    STORYTELLING
-         │
-         ▼
-      NARRATION
-         │
-         ▼
-    DIGITAL VIDEO
-```
-
-**Engineering materials**
-
-`Python` `OpenCV` `Tesseract` `FastAPI` `React` `Generative AI`
-
-**The bigger idea:** Technology should not only create the future. It should help preserve the past.
-
----
-
-### EXPERIMENT 002 — DIGITAL YANTRA GENERATOR
-
-**ANCIENT ASTRONOMY × DIGITAL ENGINEERING**
-
-`MATHEMATICS` × `GEOMETRY` × `VISUAL COMPUTING`
-
-**The question:** What happens when traditional astronomical concepts meet interactive digital visualization?
-
-A digital visualization concept inspired by traditional Indian astronomy.
-
-**The system capabilities**
-
-- Location-based yantra dimensions
-- Interactive 3D visualization
-- Automated PDF reports
-- Backend API architecture
-
-**Engineering materials**
-
-`React` `Three.js` `FastAPI` `Python` `PostgreSQL` `MongoDB`
-
-**The bigger idea:** Make complex mathematical and astronomical concepts easier to explore visually.
-
----
-
-### EXPERIMENT 003 — FRANCHISEOPS AI
-
-**INTELLIGENT FRANCHISE OPERATIONS**
-
-`BUSINESS INTELLIGENCE` × `AUTOMATION` × `ANALYTICS`
-
-**The question:** Can franchise operations become more understandable through connected data and intelligent insights?
-
-An AI-powered platform concept for monitoring and understanding franchise performance.
-
-**The operational intelligence flow**
-
-```text
-       BUSINESS DATA
-             │
-             ▼
-      PERFORMANCE
-        ANALYSIS
-             │
-       ┌─────┼─────┐
-       ▼     ▼     ▼
-     SALES  STOCK  AUDITS
-       │     │     │
-       └─────┼─────┘
-             ▼
-       AI-ASSISTED
-         INSIGHTS
-             │
-             ▼
-        REPORTS &
-       NOTIFICATIONS
-```
-
-**Engineering materials**
-
-`React` `Tailwind CSS` `FastAPI` `PostgreSQL`
-
-**The bigger idea:** Turn scattered operational information into actionable business understanding.
-
----
-
-### EXPERIMENT 004 — STUDENT PERFORMANCE ANALYTICS
-
-**TURNING ACADEMIC DATA INTO INSIGHTS**
-
-`DATA PROCESSING` × `STATISTICS` × `VISUALIZATION`
-
-**The question:** What can student performance data reveal beyond examination marks?
-
-A data analytics project focused on exploring student performance through processing, statistical analysis and visualization.
-
-**The analytical journey**
-
-```text
-       RAW DATASET
-            │
-            ▼
-     DATA EXPLORATION
-            │
-            ▼
-       PREPROCESSING
-            │
-            ▼
-    STATISTICAL ANALYSIS
-            │
-            ▼
-      VISUALIZATION
-            │
-            ▼
-      MEANINGFUL
-        INSIGHTS
-```
-
-**Engineering materials**
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
-
-**The bigger idea:** Data becomes valuable when it helps people understand what is happening and why.
-
----
+\</td>
+\</tr>
+\</table>
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/balakumarvadivel?tab=repositories](https://github.com/balakumarvadivel?tab=repositories)">
-&#x20;   \<b>↗ EXPLORE THE PROJECT REPOSITORY ARCHIVE\</b>
+&#x20;   \<img src="[https://img.shields.io/badge/OPEN_THE_PROJECT_ARCHIVE-202A34?style=for-the-badge&logo=github&logoColor=F0A45D](https://img.shields.io/badge/OPEN_THE_PROJECT_ARCHIVE-202A34?style=for-the-badge\&logo=github\&logoColor=F0A45D)" alt="Explore repositories"/>
 &#x20; \</a>
 \</p>
 
 ---
 
-\<a name="-live-telemetry">\</a>
+# THE ENGINEERING BLUEPRINT
 
-## ◉ 05 / LIVE TELEMETRY
+\<sub>TOOLS ARE DIFFERENT. THE OBJECTIVE IS THE SAME: BUILD WELL.\</sub>
 
-### A glimpse into the development process.
+\<table> \<tr> \<td width="50%" valign="top">
 
-\<p align="center">   \<img width="96%" src="[https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel&bg_color=0d1117&color=e6edf3&line=00d9c0&point=ffffff&area=true&hide_border=true&custom_title=ENGINEERING%20ACTIVITY%20TIMELINE](https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel\&bg_color=0d1117\&color=e6edf3\&line=00d9c0\&point=ffffff\&area=true\&hide_border=true\&custom_title=ENGINEERING%20ACTIVITY%20TIMELINE)" alt="GitHub activity timeline"/> \</p>
+### 01 / LANGUAGE
 
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=balakumarvadivel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00d9c0&icon_color=00d9c0&text_color=e6edf3&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=balakumarvadivel\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=00d9c0\&icon_color=00d9c0\&text_color=e6edf3\&include_all_commits=true)" alt="GitHub statistics"/>   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d9c0&text_color=e6edf3](https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=00d9c0\&text_color=e6edf3)" alt="Most used programming languages"/> \</p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,js\&theme=dark)" alt="Languages"/>
 
-\<p align="center">   \<i>Statistics are snapshots. Learning is the actual progress.\</i> \</p>
+### 02 / FRONTEND
 
----
+\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,vite\&theme=dark)" alt="Frontend"/>
 
-## ⌬ 06 / THE NEXT ITERATION
+### 03 / BACKEND
 
-### What I'm working towards
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi\&theme=dark)" alt="Backend"/>
 
-| Track       | Direction                                           |
-| :---------- | :-------------------------------------------------- |
-| BUILD       | More polished, production-minded applications       |
-| EXPLORE     | AI, ML and generative technologies                  |
-| UNDERSTAND  | Backend systems, databases and architecture         |
-| PRACTICE    | DSA and problem-solving fundamentals                |
-| ANALYZE     | Data-driven applications and intelligent dashboards |
-| COLLABORATE | Building meaningful products with creative teams    |
+\</td> \<td width="50%" valign="top">
 
-I believe good engineering comes from understanding more than just the tools being used.
+### 04 / DATA
 
----
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite\&theme=dark)" alt="Databases"/>
 
-\<a name="-outside-the-machine">\</a>
+### 05 / WORKFLOW
 
-## ◌ 07 / OUTSIDE THE MACHINE
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker\&theme=dark)" alt="Tools"/>
 
-Not everything interesting happens behind a screen.
+### 06 / ANALYTICS
 
-| Interest            | What it gives me                                        |
-| :------------------ | :------------------------------------------------------ |
-| 🌾 Farming          | A connection to real-world systems and nature           |
-| 🏊 Swimming         | A reset beyond the digital world                        |
-| 🚀 Entrepreneurship | The habit of thinking about ideas as potential products |
+`NumPy` · `Pandas` · `Matplotlib`
 
-Different environments. Different perspectives. Better questions.
+`Machine Learning` · `Generative AI`
+
+\</td> \</tr> \</table>
 
 ---
 
-\<a name="-establish-contact">\</a>
+# PROOF OF PRACTICE
 
-## ↗ 08 / ESTABLISH CONTACT
+\<p align="center">   \<sub>THE WORK LEAVES A TRACE.\</sub> \</p>
 
-\<p align="center">   \<b>GOOD IDEAS SHOULD NOT REMAIN SOLO PROJECTS.\</b> \</p>
+\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel&bg_color=10151D&color=E8E2D8&line=F0A45D&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20DEVELOPMENT%20TIMELINE](https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel\&bg_color=10151D\&color=E8E2D8\&line=F0A45D\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=THE%20DEVELOPMENT%20TIMELINE)" alt="GitHub activity"/> \</p>
 
-I'm interested in connecting with developers, engineers, builders and curious minds who enjoy exploring ideas and creating useful things.
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=balakumarvadivel&show_icons=true&hide_border=true&bg_color=10151D&title_color=F0A45D&icon_color=F0A45D&text_color=E8E2D8](https://github-readme-stats.vercel.app/api?username=balakumarvadivel\&show_icons=true\&hide_border=true\&bg_color=10151D\&title_color=F0A45D\&icon_color=F0A45D\&text_color=E8E2D8)" alt="GitHub stats"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel&layout=compact&hide_border=true&bg_color=10151D&title_color=F0A45D&text_color=E8E2D8](https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel\&layout=compact\&hide_border=true\&bg_color=10151D\&title_color=F0A45D\&text_color=E8E2D8)" alt="Language statistics"/> \</p>
 
-\<p align="center">   \<a href="[https://github.com/balakumarvadivel](https://github.com/balakumarvadivel)">     \<img src="[https://img.shields.io/badge/GITHUB-EXPLORE_THE_WORK-161b22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-EXPLORE_THE_WORK-161b22?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/balakumarv123](https://www.linkedin.com/in/balakumarv123)">     \<img src="[https://img.shields.io/badge/LINKEDIN-START_A_CONVERSATION-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-START_A_CONVERSATION-161b22?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/>   \</a>   \<a href="mailto\:vbalakumar.cs24\@bitsathy.ac.in">     \<img src="[https://img.shields.io/badge/EMAIL-OPEN_A_CHANNEL-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-OPEN_A_CHANNEL-161b22?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/>   \</a> \</p>
+---
 
-\<p align="center">   \<samp>THE NEXT INTERESTING THING STARTS WITH A QUESTION.\</samp> \</p>
+# THE HUMAN ELEMENT
+
+\<sub>AN ENGINEER IS MORE THAN THE TECHNOLOGIES THEY USE.\</sub>
+
+\<table> \<tr> \<td width="33%" align="center">
+
+### 🌱
+
+**FARMING**
+
+Learning from the real world.
+
+\</td> \<td width="33%" align="center">
+
+### ◉
+
+**SWIMMING**
+
+Finding focus and balance.
+
+\</td> \<td width="33%" align="center">
+
+### ↗
+
+**ENTREPRENEURSHIP**
+
+Seeing possibilities in ideas.
+
+\</td>
+\</tr>
+\</table>
+
+## SELECTED RECOGNITION
+
+- **Second Place** — BIT Hackathon.
+- **Runner-up** — Frontend Frenzy Hackathon.
+- **Oracle Cloud Infrastructure** — Foundations Associate.
+- **NPTEL** — Ethical Hacking, 66%.
+- **Software Development Intern** — TechnoHacks Solutions.
+
+---
 
 \<p align="center">
-&#x20; \<b>while (curiosity) { learn(); build(); question(); evolve(); }\</b>
+&#x20; \<sub>THE NEXT VERSION IS ALWAYS UNDER CONSTRUCTION.\</sub>
 \</p>
 
-\<p align="center">
-&#x20; \<sub>END OF FILE · STILL UNDER DEVELOPMENT · BALAKUMAR V\</sub>
-\</p>
+\<p align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=185&color=0:10151D,50:293641,100:10151D&text=WHAT%20SHALL%20WE%20BUILD%3F&fontSize=39&fontColor=F4F0E8&fontAlignY=42&desc=IDEAS%20WELCOME.%20COLLABORATION%20ENCOURAGED.&descSize=13&descColor=F0A45D&descAlignY=67](https://capsule-render.vercel.app/api?type=rect\&height=185\&color=0:10151D,50:293641,100:10151D\&text=WHAT%20SHALL%20WE%20BUILD%3F\&fontSize=39\&fontColor=F4F0E8\&fontAlignY=42\&desc=IDEAS%20WELCOME.%20COLLABORATION%20ENCOURAGED.\&descSize=13\&descColor=F0A45D\&descAlignY=67)" alt="What shall we build"/> \</p>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/balakumarv123](https://www.linkedin.com/in/balakumarv123)">     \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_CONNECT-LINKEDIN-202A34?style=for-the-badge&logo=linkedin&logoColor=F0A45D"/>   \</a>   \<a href="mailto\:vbalakumar.cs24\@bitsathy.ac.in">     \<img src="[https://img.shields.io/badge/START_A_CONVERSATION-EMAIL-202A34?style=for-the-badge&logo=gmail&logoColor=F0A45D](https://img.shields.io/badge/START_A_CONVERSATION-EMAIL-202A34?style=for-the-badge\&logo=gmail\&logoColor=F0A45D)"/>   \</a> \</p>
+
+\<p align="center">   \<sub>FORM / FUNCTION — AN ONGOING EXPERIMENT BY BALAKUMAR V.\</sub> \</p>
