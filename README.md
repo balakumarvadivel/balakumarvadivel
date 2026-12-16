@@ -1,94 +1,189 @@
-![SIGNAL LAB](https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080E1C,45:102B40,100:006D77&text=SIGNAL%20LAB&fontSize=58&fontColor=E5FCFF&fontAlignY=40&desc=BALAKUMAR%20V.%20%2F%20ENGINEERING%20BEYOND%20THE%20OBVIOUS&descSize=14&descColor=65E6E0&descAlignY=65)
+<!--
+╔══════════════════════════════════════════════════════════════════╗
+║  BALAKUMAR V — DEVELOPER PORTFOLIO                              ║
+║  Suggested repository: balakumarvadivel                         ║
+╚══════════════════════════════════════════════════════════════════╝
+-->
 
 <div align="center">
 
-`SYSTEM ID: BV-2028` &nbsp; · &nbsp; `FIELD: SOFTWARE ENGINEERING` &nbsp; · &nbsp; `STATUS: BUILDING`
+<a href="https://github.com/balakumarvadivel">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=BALAKUMAR&fontSize=72&fontColor=00F5D4&stroke=00F5D4&strokeWidth=1&animation=fadeIn&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=17&descAlignY=70&color=0:080B18,50:101A35,100:080B18" width="100%" alt="Balakumar developer banner"/>
+</a>
 
-[LINKEDIN](https://www.linkedin.com/in/balakumarv123) &nbsp; ◈ &nbsp; [GITHUB](https://github.com/balakumarvadivel) &nbsp; ◈ &nbsp; [EMAIL](mailto:vbalakumar.cs24@bitsathy.ac.in)
+<br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=650&height=55&lines=Computer+Science+Engineering+Student;Full-Stack+Developer+%7C+AI+Enthusiast;Building+Ideas+Into+Real+Products;Code.+Create.+Innovate.+Repeat." alt="Animated developer introduction"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/balakumarvadivel">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=00F5D4"/>
+</a>
+<a href="https://www.linkedin.com/in/balakumarv123">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+<a href="mailto:vbalakumar.cs24@bitsathy.ac.in">
+  <img src="https://img.shields.io/badge/Email-Say%20hello-111827?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+<br/><br/>
+
+**I don't just write code. I build solutions that turn ambitious ideas into reality.**
+
+*Full-stack engineering × Artificial intelligence × Data-driven innovation*
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=balakumarvadivel&style=flat-square&color=00F5D4&label=PROFILE+VISITORS" alt="Profile visitors"/>
 
 </div>
 
 ---
 
-## / 01 — OPERATOR PROFILE
+## `01` — The Developer Behind the Code
 
-| FIELD | INFORMATION |
-|:---|:---|
-| Name | **Balakumar V.** |
-| Discipline | Computer Science Engineering |
-| Primary focus | Full-Stack Development |
-| Exploration | Artificial Intelligence · Data Analytics |
-| Current mission | Build useful software and strengthen problem-solving skills |
-| Location | India |
+<img align="right" width="34%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel&layout=donut&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=00F5D4&text_color=E6EDF3" alt="Most used languages"/>
 
-> I don't just want to use technology. I want to understand it, experiment with it and build something meaningful with it.
+Hey, I'm **Balakumar V**, a Computer Science Engineering student passionate about creating software that solves meaningful problems.
+
+I enjoy working across the development stack, experimenting with AI-powered systems, and transforming concepts into functional applications.
+
+My approach is simple: **understand the problem, engineer the solution, and keep improving it.**
+
+- `01` — Building full-stack web applications.
+- `02` — Exploring AI/ML and intelligent automation.
+- `03` — Turning data into meaningful insights.
+- `04` — Developing APIs and backend systems.
+- `05` — Exploring hackathons, product ideas, and entrepreneurship.
+- `06` — Strengthening DSA and software engineering fundamentals.
+
+<br clear="right"/>
 
 ---
 
-## / 02 — ACTIVE RESEARCH
+## `02` — My Engineering Arsenal
+
+<div align="center">
+
+### `</>` Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" alt="Programming languages"/>
+
+### `◈` Frontend Engineering
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+
+### `{ }` Backend & APIs
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" alt="Backend technologies"/>
+
+### `▤` Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&theme=dark" alt="Database technologies"/>
+
+### `⌘` Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Development tools"/>
+
+### `✳` Data & AI
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge" alt="Machine learning"/>
+<img src="https://img.shields.io/badge/Generative%20AI-00A67E?style=for-the-badge" alt="Generative AI"/>
+
+</div>
+
+---
+
+## `03` — Selected Engineering Projects
+
+*Ideas are easy. Engineering them into working solutions is the real challenge.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ PROJECT 001
+### ◈ AGARAM
+**AI for Living Heritage**
 
-![AGARAM](https://capsule-render.vercel.app/api?type=rect&height=100&color=0:25213D,100:51447B&text=AGARAM&fontSize=34&fontColor=FFFFFF)
+An AI-powered heritage preservation concept that transforms historical manuscripts into accessible digital stories.
 
-**AI FOR LIVING HERITAGE**
+**THE PIPELINE**
 
-Turning historical manuscripts and cultural knowledge into accessible digital experiences through AI-assisted digitization and storytelling.
+`OCR` → `Translation` → `Storytelling` → `Narration` → `Video`
 
-`PYTHON` `OCR` `TESSERACT` `FASTAPI` `REACT`
+**ENGINEERING STACK**
 
-**RESEARCH AREA:** Heritage + Artificial Intelligence
+`Python` `OpenCV` `Tesseract` `FastAPI` `React` `Generative AI`
+
+**THE VISION**
+
+Make historical knowledge easier to preserve, explore, and experience.
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ PROJECT 002
+### ◈ Digital Yantra Generator
+**Ancient Astronomy × Digital Engineering**
 
-![YANTRA](https://capsule-render.vercel.app/api?type=rect&height=100&color=0:073B4C,100:087E8B&text=YANTRA&fontSize=34&fontColor=FFFFFF)
+A digital visualization concept inspired by traditional Indian astronomy.
 
-**DIGITAL YANTRA GENERATOR**
+**CORE CAPABILITIES**
 
-A computational exploration of traditional astronomy-inspired yantras, with 13 yantras and dynamic results from date, time and location inputs.
+- Location-based yantra dimensions
+- Interactive 3D visualization
+- Automated PDF reports
+- Backend API architecture
 
-`REACT` `JAVASCRIPT` `TAILWIND`
+**ENGINEERING STACK**
 
-**RESEARCH AREA:** Computation + Traditional Knowledge
+`React` `Three.js` `FastAPI` `Python` `PostgreSQL` `MongoDB`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ PROJECT 003
+### ◈ FranchiseOps AI
+**Intelligent Franchise Operations**
 
-![QR SYSTEM](https://capsule-render.vercel.app/api?type=rect&height=100&color=0:153B2B,100:25845A&text=QR%20SYSTEM&fontSize=30&fontColor=FFFFFF)
+An AI-powered platform concept for understanding and managing franchise performance.
 
-**QR ATTENDANCE**
+**CORE CAPABILITIES**
 
-A contactless attendance management system using QR codes, backend APIs and database workflows.
+- Outlet performance analytics
+- Sales and inventory monitoring
+- Audit management
+- AI-assisted business insights
+- Notifications and reporting
 
-`NODE.JS` `EXPRESS` `MONGODB`
+**ENGINEERING STACK**
 
-**RESEARCH AREA:** Backend + Automation
+`React` `Tailwind CSS` `FastAPI` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ PROJECT 004
+### ◈ Student Analytics
+**Turning Academic Data Into Insights**
 
-![FRONTEND](https://capsule-render.vercel.app/api?type=rect&height=100&color=0:39234B,100:7546A1&text=FRONTEND%20FRENZY&fontSize=27&fontColor=FFFFFF)
+A data analytics project focused on exploring student performance through data processing, metrics, and visualizations.
 
-**INTERFACE ENGINEERING**
+**CORE CAPABILITIES**
 
-A collaborative frontend hackathon experience focused on responsive interfaces, usability and rapid development.
+- Dataset exploration and preprocessing
+- Statistical analysis
+- Performance visualization
+- Insight-driven reporting
 
-`REACT` `JAVASCRIPT` `TAILWIND`
+**ENGINEERING STACK**
 
-**RESEARCH AREA:** Frontend + Collaboration
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 </td>
 </tr>
@@ -96,78 +191,106 @@ A collaborative frontend hackathon experience focused on responsive interfaces, 
 
 <div align="center">
 
-[EXPLORE THE FULL PROJECT ARCHIVE →](https://github.com/balakumarvadivel?tab=repositories)
+<a href="https://github.com/balakumarvadivel?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00F5D4?style=for-the-badge&logo=github&logoColor=080B18&labelColor=101A35" alt="Explore all projects"/>
+</a>
 
 </div>
 
 ---
 
-## / 03 — ENGINEERING CAPABILITIES
+## `04` — GitHub Activity & Statistics
 
-| SYSTEM | TECHNOLOGIES |
+<div align="center">
+
+<a href="https://github.com/balakumarvadivel">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=balakumarvadivel&show_icons=true&rank_icon=github&hide_border=true&bg_color=080B18&title_color=00F5D4&icon_color=00F5D4&text_color=E6EDF3&include_all_commits=true" alt="GitHub statistics"/>
+</a>
+<a href="https://streak-stats.demolab.com/?user=balakumarvadivel">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=balakumarvadivel&theme=tokyonight&hide_border=true&background=080B18&ring=00F5D4&fire=FFB86C&currStreakLabel=00F5D4" alt="GitHub contribution streak"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/balakumarvadivel">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel&bg_color=080B18&color=E6EDF3&line=00F5D4&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" alt="GitHub contribution graph"/>
+</a>
+
+</div>
+
+---
+
+## `05` — Current Mission
+
+<div align="center">
+
+| Focus | Mission |
 |:---|:---|
-| `01 / LANGUAGE` | C · C++ · Python · Java · JavaScript |
-| `02 / INTERFACE` | HTML · CSS · React · Tailwind · Vite |
-| `03 / SERVER` | Node.js · Express · FastAPI |
-| `04 / DATA` | MySQL · PostgreSQL · MongoDB · SQLite |
-| `05 / INTELLIGENCE` | NumPy · Pandas · Matplotlib · Machine Learning · Generative AI |
-| `06 / TOOLCHAIN` | Git · GitHub · VS Code · Docker · OCI |
-
-<div align="center">
-
-![Tech Stack](https://skillicons.dev/icons?i=python,cpp,java,js,react,nodejs,fastapi,mongodb,mysql,git,docker&theme=dark)
+| `01 / BUILD` | Develop polished, production-minded full-stack applications |
+| `02 / EXPLORE` | Experiment with AI, ML, and generative technologies |
+| `03 / ANALYZE` | Create data-driven tools and intelligent dashboards |
+| `04 / ENGINEER` | Improve API design, databases, and system architecture |
+| `05 / SOLVE` | Practice DSA and tackle challenging coding problems |
+| `06 / COLLABORATE` | Build useful products with creative teams |
 
 </div>
 
 ---
 
-## / 04 — TELEMETRY
+## `06` — The Principles I Code By
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=balakumarvadivel&show_icons=true&theme=transparent&hide_border=true&title_color=65E6E0&icon_color=FF9E64&text_color=C9D8E8)
+<img src="https://img.shields.io/badge/01-LEARN-101A35?style=for-the-badge&labelColor=00F5D4" alt="Learn"/>
+<img src="https://img.shields.io/badge/02-BUILD-101A35?style=for-the-badge&labelColor=00F5D4" alt="Build"/>
+<img src="https://img.shields.io/badge/03-EXPERIMENT-101A35?style=for-the-badge&labelColor=00F5D4" alt="Experiment"/>
+<img src="https://img.shields.io/badge/04-IMPROVE-101A35?style=for-the-badge&labelColor=00F5D4" alt="Improve"/>
+<img src="https://img.shields.io/badge/05-SHARE-101A35?style=for-the-badge&labelColor=00F5D4" alt="Share"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=balakumarvadivel&layout=compact&theme=transparent&hide_border=true&title_color=65E6E0&text_color=C9D8E8)
+<br/><br/>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=balakumarvadivel&bg_color=080E1C&color=C9D8E8&line=65E6E0&point=FF9E64&hide_border=true)
+> *"Great software is not just about writing code. It's about solving the right problems, thoughtfully."*
 
 </div>
 
 ---
 
-## / 05 — FIELD RECORDS
+## `07` — Beyond the Terminal
 
-| RECOGNITION | RECORD |
-|:---|:---|
-| Hackathon | Second Place — BIT Hackathon |
-| Frontend | Runner-up — Frontend Frenzy |
-| Cloud | Oracle Cloud Infrastructure Foundations Associate |
-| NPTEL | Ethical Hacking — 66% |
-| Internship | Software Development Intern — TechnoHacks Solutions |
+When I'm not coding, you'll probably find me exploring new ideas, working on team projects, or spending time with:
+
+- 🌾 **Farming** — staying connected to the real world.
+- 🏊 **Swimming** — refreshing the mind beyond the screen.
+- 🚀 **Entrepreneurship** — thinking about ideas that can become useful products.
 
 ---
 
-## / 06 — OUTSIDE THE LAB
+## `08` — Let's Build Something Meaningful
 
 <div align="center">
 
-| 🌱 | 🏊 | 💡 |
-|:---:|:---:|:---:|
-| **FARMING** | **SWIMMING** | **ENTREPRENEURSHIP** |
-| Learning from nature | Discipline and focus | Turning ideas into possibilities |
+**Have an interesting idea, an ambitious project, or an opportunity to collaborate?**
 
-</div>
+I'm always interested in connecting with developers, builders, and curious minds.
 
----
+<br/>
 
-![SIGNAL LAB FOOTER](https://capsule-render.vercel.app/api?type=rect&height=130&color=0:006D77,50:102B40,100:080E1C&text=END%20OF%20TRANSMISSION&fontSize=27&fontColor=E5FCFF&fontAlignY=45&desc=THE%20NEXT%20IDEA%20STARTS%20HERE.&descSize=13&descColor=65E6E0&descAlignY=70)
+<a href="https://www.linkedin.com/in/balakumarv123">
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+<a href="https://github.com/balakumarvadivel">
+  <img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
+</a>
+<a href="mailto:vbalakumar.cs24@bitsathy.ac.in">
+  <img src="https://img.shields.io/badge/LET'S%20TALK-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
+</a>
 
-<div align="center">
+<br/><br/>
 
-**OPEN TO COLLABORATION · BUILDING · LEARNING**
+### `while(alive) { learn(); build(); repeat(); }`
 
-[CONNECT WITH ME](https://www.linkedin.com/in/balakumarv123)
+*Thanks for exploring my corner of GitHub.*
 
-`SIGNAL LAB / BALAKUMAR V. / VERSION 01`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:101A35,100:080B18&height=120&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
