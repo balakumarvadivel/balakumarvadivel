@@ -1,7 +1,7 @@
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/balakumarvadivel/balakumarvadivel/main/assets/bvk-header.svg"
+    src="./assets/bvk-header.svg"
+    alt="BVK.OS | Balakumar V."
     width="100%"
-    alt="BVK.OS | Balakumar V. Developer Portfolio"
   />
 </div>
